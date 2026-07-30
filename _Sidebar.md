@@ -4,17 +4,15 @@
 
 ---
 
-## 📖 기본 CS 개념
+## 📖 학습 분야
 
-[Operating System](운영체제)
+[운영체제](Home#운영체제)
 
-[Network](네트워크)
+[네트워크](Home#네트워크)
 
-[Security](보안)
+[보안](Home#보안)
 
-[Backend](백엔드)
-
-[Frontend](프론트엔드)
+[자기 분야 심화](Home#자기-분야-심화)
 
 ---
 
