@@ -11,23 +11,23 @@
 
 ## 🗂️ 학습 커리큘럼
 
-| 주차 | 분야 | 학습 내용 |
-|---|---|---|
-| 1주차 | 운영체제 | [1주차 - 운영체제](1주차) |
-| 2주차 | 운영체제 | [2주차 - 운영체제](2주차) |
-| 3주차 | 운영체제 | [3주차 - 운영체제](3주차) |
-| 4주차 | 운영체제 | [4주차 - 운영체제](4주차) |
-| 5주차 | 운영체제 | [5주차 - 운영체제](5주차) |
-| 6주차 | 네트워크 | [6주차 - 네트워크](6주차) |
-| 7주차 | 네트워크 | [7주차 - 네트워크](7주차) |
-| 8주차 | 네트워크 / 보안 | [8주차 - 네트워크와 보안](8주차) |
-| 9주차 | 보안 | [9주차 - 보안](9주차) |
-| 10주차 | 자기 분야 심화 | [10주차 - 자기 분야 심화](10주차) |
-| 11주차 | 자기 분야 심화 | [11주차 - 자기 분야 심화](11주차) |
-| 12주차 | 자기 분야 심화 | [12주차 - 자기 분야 심화](12주차) |
-| 13주차 | 자기 분야 심화 | [13주차 - 자기 분야 심화](13주차) |
-| 14주차 | 자기 분야 심화 | [14주차 - 자기 분야 심화](14주차) |
-| 15주차 | 자기 분야 심화 | [15주차 - 자기 분야 심화](15주차) |
+| 주차 | 분야 | 주제 | 주요 키워드 |
+|---|---|---|---|
+| 1주차 | 운영체제 | 프로세스와 스레드 | 프로세스, 스레드, PCB, TCB, Context Switching, 멀티프로세스, 멀티스레드 |
+| 2주차 | 운영체제 | CPU 스케줄링 | 스케줄링 기준, FCFS, SJF, Round Robin, Priority Scheduling, Starvation, Aging |
+| 3주차 | 운영체제 | 동기화와 데드락 | Race Condition, Critical Section, Mutex, Semaphore, Monitor, Deadlock, Deadlock Prevention |
+| 4주차 | 운영체제 | 메모리 관리 | 메모리 구조, 주소 바인딩, Swapping, Paging, Segmentation, TLB |
+| 5주차 | 운영체제 | 가상 메모리와 파일 시스템 | Virtual Memory, Demand Paging, Page Fault, Page Replacement, File System, I/O |
+| 6주차 | 네트워크 | 네트워크 기본 구조 | OSI 7 Layer, TCP/IP 4 Layer, Encapsulation, IP, Port, DNS |
+| 7주차 | 네트워크 | TCP와 UDP | TCP, UDP, 3-Way Handshake, 4-Way Handshake, 흐름 제어, 혼잡 제어 |
+| 8주차 | 네트워크 / 보안 | HTTP, HTTPS, TLS | HTTP, HTTPS, HTTP Method, Status Code, Cookie, Session, TLS, SSL |
+| 9주차 | 보안 | 인증, 인가, 웹 보안 | Authentication, Authorization, Hash, Encryption, JWT, OAuth, CORS, XSS, CSRF |
+| 10주차 | 자기 분야 심화 | 자유 주제 | 담당자가 주제 선정 |
+| 11주차 | 자기 분야 심화 | 자유 주제 | 담당자가 주제 선정 |
+| 12주차 | 자기 분야 심화 | 자유 주제 | 담당자가 주제 선정 |
+| 13주차 | 자기 분야 심화 | 자유 주제 | 담당자가 주제 선정 |
+| 14주차 | 자기 분야 심화 | 자유 주제 | 담당자가 주제 선정 |
+| 15주차 | 자기 분야 심화 | 자유 주제 | 담당자가 주제 선정 |
 
 ---
 
